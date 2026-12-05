@@ -45,6 +45,10 @@ pythonVersion = "3.12"
 venvPath = "."
 venv = ".venv"
 include = ["src", "tests", "evals"]
+# httpx JSON is Any. These reports only repeat that fact.
+reportUnknownVariableType = "none"
+reportUnknownMemberType = "none"
+reportUnknownArgumentType = "none"
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "evals"]

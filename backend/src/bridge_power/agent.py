@@ -11,6 +11,7 @@ import re
 import uuid
 from dataclasses import dataclass, field
 from datetime import date
+from typing import Literal
 
 from bridge_power.assumptions import apply_overrides, fraction_for_status
 from bridge_power.congestion import Catalog
@@ -29,8 +30,10 @@ from bridge_power.models import (
     TraceStep,
 )
 from bridge_power.sizing import size_options, timeline
-from bridge_power.sources import ATTRIBUTION_GRID, citation
+from bridge_power.sources import ATTRIBUTION_GRID, Citation, citation
 from bridge_power.specsheet import explanation, to_markdown
+
+NoteStatus = Literal["recorded", "accepted", "replaced", "none"]
 
 TOOL_SPECS: list[dict[str, object]] = [
     {
@@ -88,7 +91,7 @@ class Ctx:
     congestion: CongestionView | None = None
     load: LoadProfile | None = None
     options: list[SizedOption] | None = None
-    done: set[str] = field(default_factory=set)
+    done: set[str] = field(default_factory=lambda: set())
 
 
 def run_configuration(
@@ -331,7 +334,7 @@ def _size(ctx: Ctx, steps: list[TraceStep]) -> None:
         fraction=fraction,
         assumptions=ctx.assumptions,
         snapshot=snapshot,
-        relief_year=area.expected_year_resolved,
+        relief_year=area.relief_year,
         supply_label=area.area_name,
         operator=area.operator,
     )
@@ -353,7 +356,7 @@ def _size(ctx: Ctx, steps: list[TraceStep]) -> None:
             inputs={
                 "peak_kw": ctx.load.peak_kw,
                 "fraction": fraction,
-                "relief_year": area.expected_year_resolved,
+                "relief_year": area.relief_year,
                 "snapshot_date": ctx.congestion.snapshot_date,
             },
             outputs={"options": [option.model_dump(mode="json") for option in options]},
@@ -379,7 +382,7 @@ def _model_note(
     text: str,
     model_name: str,
     options: list[SizedOption],
-) -> tuple[str | None, str]:
+) -> tuple[str | None, NoteStatus]:
     if model_name == "scripted-demo":
         return RECORDED_NOTE, "recorded"
     if not text.strip():
@@ -428,7 +431,7 @@ def _step(
     tool: str | None = None,
     inputs: dict[str, object] | None = None,
     outputs: dict[str, object] | None = None,
-    sources: list[object] | None = None,
+    sources: list[Citation] | None = None,
     assumptions: list[str] | None = None,
 ) -> TraceStep:
     payload: dict[str, object] = {
@@ -438,10 +441,7 @@ def _step(
         "tool": tool,
         "inputs": inputs or {},
         "outputs": outputs or {},
-        "sources": [
-            source.model_dump(mode="json") if hasattr(source, "model_dump") else source
-            for source in (sources or [])
-        ],
+        "sources": [source.model_dump(mode="json") for source in (sources or [])],
         "assumptions": assumptions or [],
     }
     return TraceStep.model_validate(payload)
