@@ -141,6 +141,286 @@
           "operator": "Enexis",
           "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7471-enexis.json"
         }
+      ],
+      "1215": [
+        {
+          "id": "pc4:1215:Liander",
+          "slug": "pc4-1215-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1215-liander.json"
+        }
+      ],
+      "1477": [
+        {
+          "id": "pc4:1477:Liander",
+          "slug": "pc4-1477-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1477-liander.json"
+        }
+      ],
+      "1751": [
+        {
+          "id": "pc4:1751:Liander",
+          "slug": "pc4-1751-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1751-liander.json"
+        }
+      ],
+      "2033": [
+        {
+          "id": "pc4:2033:Liander",
+          "slug": "pc4-2033-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2033-liander.json"
+        }
+      ],
+      "2342": [
+        {
+          "id": "pc4:2342:Liander",
+          "slug": "pc4-2342-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2342-liander.json"
+        }
+      ],
+      "2641": [
+        {
+          "id": "pc4:2641:Stedin",
+          "slug": "pc4-2641-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2641-stedin.json"
+        }
+      ],
+      "2994": [
+        {
+          "id": "pc4:2994:Stedin",
+          "slug": "pc4-2994-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2994-stedin.json"
+        }
+      ],
+      "3207": [
+        {
+          "id": "pc4:3207:Stedin",
+          "slug": "pc4-3207-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3207-stedin.json"
+        }
+      ],
+      "3452": [
+        {
+          "id": "pc4:3452:Stedin",
+          "slug": "pc4-3452-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3452-stedin.json"
+        }
+      ],
+      "3511": [
+        {
+          "id": "pc4:3511:Stedin",
+          "slug": "pc4-3511-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3511-stedin.json"
+        }
+      ],
+      "3771": [
+        {
+          "id": "pc4:3771:Liander",
+          "slug": "pc4-3771-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3771-liander.json"
+        }
+      ],
+      "4032": [
+        {
+          "id": "pc4:4032:Liander",
+          "slug": "pc4-4032-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4032-liander.json"
+        }
+      ],
+      "4331": [
+        {
+          "id": "pc4:4331:Stedin",
+          "slug": "pc4-4331-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4331-stedin.json"
+        }
+      ],
+      "4584": [
+        {
+          "id": "pc4:4584:Stedin",
+          "slug": "pc4-4584-stedin",
+          "operator": "Stedin",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4584-stedin.json"
+        }
+      ],
+      "4881": [
+        {
+          "id": "pc4:4881:Enexis",
+          "slug": "pc4-4881-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4881-enexis.json"
+        }
+      ],
+      "5236": [
+        {
+          "id": "pc4:5236:Enexis",
+          "slug": "pc4-5236-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5236-enexis.json"
+        }
+      ],
+      "5435": [
+        {
+          "id": "pc4:5435:Enexis",
+          "slug": "pc4-5435-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5435-enexis.json"
+        }
+      ],
+      "5694": [
+        {
+          "id": "pc4:5694:Enexis",
+          "slug": "pc4-5694-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5694-enexis.json"
+        }
+      ],
+      "6003": [
+        {
+          "id": "pc4:6003:Enexis",
+          "slug": "pc4-6003-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6003-enexis.json"
+        }
+      ],
+      "6247": [
+        {
+          "id": "pc4:6247:Enexis",
+          "slug": "pc4-6247-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6247-enexis.json"
+        }
+      ],
+      "6579": [
+        {
+          "id": "pc4:6579:Liander",
+          "slug": "pc4-6579-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6579-liander.json"
+        }
+      ],
+      "6861": [
+        {
+          "id": "pc4:6861:Liander",
+          "slug": "pc4-6861-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6861-liander.json"
+        }
+      ],
+      "7142": [
+        {
+          "id": "pc4:7142:Liander",
+          "slug": "pc4-7142-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7142-liander.json"
+        }
+      ],
+      "7467": [
+        {
+          "id": "pc4:7467:Enexis",
+          "slug": "pc4-7467-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7467-enexis.json"
+        }
+      ],
+      "7702": [
+        {
+          "id": "pc4:7702:Enexis",
+          "slug": "pc4-7702-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7702-enexis.json"
+        }
+      ],
+      "7924": [
+        {
+          "id": "pc4:7924:Enexis",
+          "slug": "pc4-7924-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7924-enexis.json"
+        }
+      ],
+      "8211": [
+        {
+          "id": "pc4:8211:Liander",
+          "slug": "pc4-8211-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8211-liander.json"
+        }
+      ],
+      "8412": [
+        {
+          "id": "pc4:8412:Liander",
+          "slug": "pc4-8412-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8412-liander.json"
+        }
+      ],
+      "8584": [
+        {
+          "id": "pc4:8584:Liander",
+          "slug": "pc4-8584-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8584-liander.json"
+        }
+      ],
+      "8881": [
+        {
+          "id": "pc4:8881:Liander",
+          "slug": "pc4-8881-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8881-liander.json"
+        }
+      ],
+      "9132": [
+        {
+          "id": "pc4:9132:Liander",
+          "slug": "pc4-9132-liander",
+          "operator": "Liander",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9132-liander.json"
+        }
+      ],
+      "9362": [
+        {
+          "id": "pc4:9362:Enexis",
+          "slug": "pc4-9362-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9362-enexis.json"
+        }
+      ],
+      "9602": [
+        {
+          "id": "pc4:9602:Enexis",
+          "slug": "pc4-9602-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9602-enexis.json"
+        }
+      ],
+      "9797": [
+        {
+          "id": "pc4:9797:Enexis",
+          "slug": "pc4-9797-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9797-enexis.json"
+        }
+      ],
+      "9997": [
+        {
+          "id": "pc4:9997:Enexis",
+          "slug": "pc4-9997-enexis",
+          "operator": "Enexis",
+          "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9997-enexis.json"
+        }
       ]
     }
   },
@@ -556,6 +836,1441 @@
         "queue_requests": 21,
         "relief_year": 2030,
         "capacity_mw": 86.39
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:1215:Liander",
+      "slug": "pc4-1215-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1215-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A1215%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "1215",
+      "area_name": "OS HILVERSUM JONKERWEG 10-1i",
+      "operator": "Liander",
+      "municipality": "Hilversum",
+      "province": "Noord-Holland",
+      "lat": 52.21378,
+      "lon": 5.15636,
+      "supply_area_id": "OS HILVERSUM JONKERWEG 10-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 4.05138,
+        "queue_requests": 26,
+        "relief_year": 2032,
+        "capacity_mw": 36
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": 36
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:1477:Liander",
+      "slug": "pc4-1477-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1477-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A1477%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "1477",
+      "area_name": "OS EDAM 10-2i",
+      "operator": "Liander",
+      "municipality": "Edam-Volendam",
+      "province": "Noord-Holland",
+      "lat": 52.54541,
+      "lon": 4.9855,
+      "supply_area_id": "OS EDAM 10-2i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 4.43088,
+        "queue_requests": 22,
+        "relief_year": 2026,
+        "capacity_mw": 24
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 1.133,
+        "queue_requests": 8,
+        "relief_year": null,
+        "capacity_mw": 48
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:1751:Liander",
+      "slug": "pc4-1751-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-1751-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A1751%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "1751",
+      "area_name": "OS SCHAGEN 10-2i",
+      "operator": "Liander",
+      "municipality": "Schagen",
+      "province": "Noord-Holland",
+      "lat": 52.80756,
+      "lon": 4.74991,
+      "supply_area_id": "OS SCHAGEN 10-2i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 3.6552,
+        "queue_requests": 12,
+        "relief_year": 2032,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 4.176,
+        "queue_requests": 14,
+        "relief_year": 2032,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:2033:Liander",
+      "slug": "pc4-2033-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2033-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A2033%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "2033",
+      "area_name": "OS VIJFHUIZEN 20-3i",
+      "operator": "Liander",
+      "municipality": "Haarlem",
+      "province": "Noord-Holland",
+      "lat": 52.37589,
+      "lon": 4.66304,
+      "supply_area_id": "OS VIJFHUIZEN 20-3i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 8.9709,
+        "queue_requests": 54,
+        "relief_year": 2032,
+        "capacity_mw": 88
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": 132
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:2342:Liander",
+      "slug": "pc4-2342-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2342-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A2342%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "2342",
+      "area_name": "OS RIJKSUNIVERSITEIT LEIDEN 10-1i",
+      "operator": "Liander",
+      "municipality": "Oegstgeest",
+      "province": "Zuid-Holland",
+      "lat": 52.17409,
+      "lon": 4.45511,
+      "supply_area_id": "OS RIJKSUNIVERSITEIT LEIDEN 10-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 11.60104,
+        "queue_requests": 6,
+        "relief_year": 2030,
+        "capacity_mw": 22
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": 65
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:2641:Stedin",
+      "slug": "pc4-2641-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2641-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A2641%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "2641",
+      "area_name": "Pijnacker 1",
+      "operator": "Stedin",
+      "municipality": "Pijnacker-Nootdorp",
+      "province": "Zuid-Holland",
+      "lat": 52.01568,
+      "lon": 4.43459,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:2994:Stedin",
+      "slug": "pc4-2994-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-2994-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A2994%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "2994",
+      "area_name": "Zuidwijk",
+      "operator": "Stedin",
+      "municipality": "Barendrecht",
+      "province": "Zuid-Holland",
+      "lat": 51.86124,
+      "lon": 4.50249,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:3207:Stedin",
+      "slug": "pc4-3207-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3207-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A3207%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "3207",
+      "area_name": "Spijkenisse en buitengebied",
+      "operator": "Stedin",
+      "municipality": "Nissewaard",
+      "province": "Zuid-Holland",
+      "lat": 51.83672,
+      "lon": 4.38451,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:3452:Stedin",
+      "slug": "pc4-3452-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3452-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A3452%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "3452",
+      "area_name": "Oudenrijn",
+      "operator": "Stedin",
+      "municipality": "Utrecht",
+      "province": "Utrecht",
+      "lat": 52.09391,
+      "lon": 5.00772,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:3511:Stedin",
+      "slug": "pc4-3511-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3511-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A3511%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "3511",
+      "area_name": "Utrecht Lage Weide",
+      "operator": "Stedin",
+      "municipality": "Utrecht",
+      "province": "Utrecht",
+      "lat": 52.08824,
+      "lon": 5.11604,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:3771:Liander",
+      "slug": "pc4-3771-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-3771-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A3771%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "3771",
+      "area_name": "OS HARSELAAR 20-3i",
+      "operator": "Liander",
+      "municipality": "Barneveld",
+      "province": "Gelderland",
+      "lat": 52.15005,
+      "lon": 5.59773,
+      "supply_area_id": "OS HARSELAAR 20-3i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 70.93871,
+        "queue_requests": 77,
+        "relief_year": 2030,
+        "capacity_mw": 94
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 64.22,
+        "queue_requests": 49,
+        "relief_year": null,
+        "capacity_mw": 94
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:4032:Liander",
+      "slug": "pc4-4032-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4032-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A4032%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "4032",
+      "area_name": "OS TIEL 10-2i",
+      "operator": "Liander",
+      "municipality": "Buren",
+      "province": "Gelderland",
+      "lat": 51.93618,
+      "lon": 5.47596,
+      "supply_area_id": "OS TIEL 10-2i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 36.03704,
+        "queue_requests": 53,
+        "relief_year": 2032,
+        "capacity_mw": 37
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 23.432,
+        "queue_requests": 36,
+        "relief_year": 2032,
+        "capacity_mw": 83
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:4331:Stedin",
+      "slug": "pc4-4331-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4331-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A4331%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "4331",
+      "area_name": "Middelburg",
+      "operator": "Stedin",
+      "municipality": "Middelburg (Z.)",
+      "province": "Zeeland",
+      "lat": 51.49983,
+      "lon": 3.6137,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:4584:Stedin",
+      "slug": "pc4-4584-stedin",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4584-stedin.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A4584%3AStedin",
+      "area_type": "postcode4",
+      "area_id": "4584",
+      "area_name": "Cambron",
+      "operator": "Stedin",
+      "municipality": "Hulst",
+      "province": "Zeeland",
+      "lat": 51.32903,
+      "lon": 4.04419,
+      "supply_area_id": null,
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": null
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:4881:Enexis",
+      "slug": "pc4-4881-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-4881-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A4881%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "4881",
+      "area_name": "ETN Etten Leur",
+      "operator": "Enexis",
+      "municipality": "Zundert",
+      "province": "Noord-Brabant",
+      "lat": 51.46829,
+      "lon": 4.67195,
+      "supply_area_id": "ETN",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 54.079,
+        "queue_requests": 153,
+        "relief_year": 2026,
+        "capacity_mw": 181.32
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 40.823,
+        "queue_requests": 108,
+        "relief_year": 2028,
+        "capacity_mw": 173.62
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:5236:Enexis",
+      "slug": "pc4-5236-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5236-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A5236%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "5236",
+      "area_name": "HTN 's-Hertogenbosch Noord",
+      "operator": "Enexis",
+      "municipality": "'s-Hertogenbosch",
+      "province": "Noord-Brabant",
+      "lat": 51.741,
+      "lon": 5.33999,
+      "supply_area_id": "HTN",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 77.593,
+        "queue_requests": 299,
+        "relief_year": null,
+        "capacity_mw": 193.4
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 47.495,
+        "queue_requests": 107,
+        "relief_year": 2029,
+        "capacity_mw": 166.71
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:5435:Enexis",
+      "slug": "pc4-5435-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5435-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A5435%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "5435",
+      "area_name": "HPS Haps",
+      "operator": "Enexis",
+      "municipality": "Land van Cuijk",
+      "province": "Noord-Brabant",
+      "lat": 51.70865,
+      "lon": 5.90443,
+      "supply_area_id": "HPS",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 52.814,
+        "queue_requests": 115,
+        "relief_year": 2034,
+        "capacity_mw": 91.95
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 78.149,
+        "queue_requests": 76,
+        "relief_year": null,
+        "capacity_mw": 83.69
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:5694:Enexis",
+      "slug": "pc4-5694-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-5694-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A5694%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "5694",
+      "area_name": "BT Best",
+      "operator": "Enexis",
+      "municipality": "Son en Breugel",
+      "province": "Noord-Brabant",
+      "lat": 51.51358,
+      "lon": 5.52133,
+      "supply_area_id": "BT",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 43.552,
+        "queue_requests": 138,
+        "relief_year": 2028,
+        "capacity_mw": 101.05
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 16.826,
+        "queue_requests": 51,
+        "relief_year": 2028,
+        "capacity_mw": 90.17
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:6003:Enexis",
+      "slug": "pc4-6003-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6003-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A6003%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "6003",
+      "area_name": "NEDW Nederweert",
+      "operator": "Enexis",
+      "municipality": "Weert",
+      "province": "Limburg",
+      "lat": 51.2727,
+      "lon": 5.70579,
+      "supply_area_id": "NEDW",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 20.015,
+        "queue_requests": 81,
+        "relief_year": 2026,
+        "capacity_mw": 136.8
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 38.522,
+        "queue_requests": 81,
+        "relief_year": 2026,
+        "capacity_mw": 135.42
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:6247:Enexis",
+      "slug": "pc4-6247-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6247-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A6247%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "6247",
+      "area_name": "HEER Heer",
+      "operator": "Enexis",
+      "municipality": "Eijsden-Margraten",
+      "province": "Limburg",
+      "lat": 50.8067,
+      "lon": 5.73195,
+      "supply_area_id": "HEER",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 12.704,
+        "queue_requests": 45,
+        "relief_year": null,
+        "capacity_mw": 44.22
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 3.593,
+        "queue_requests": 15,
+        "relief_year": 2026,
+        "capacity_mw": 40
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:6579:Liander",
+      "slug": "pc4-6579-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6579-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A6579%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "6579",
+      "area_name": "OS WINSELINGSEWEG 10-3i",
+      "operator": "Liander",
+      "municipality": "Berg en Dal",
+      "province": "Gelderland",
+      "lat": 51.86006,
+      "lon": 6.00663,
+      "supply_area_id": "OS WINSELINGSEWEG 10-3i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 13.56142,
+        "queue_requests": 23,
+        "relief_year": 2029,
+        "capacity_mw": 33
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 0.695,
+        "queue_requests": 6,
+        "relief_year": null,
+        "capacity_mw": 65
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:6861:Liander",
+      "slug": "pc4-6861-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-6861-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A6861%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "6861",
+      "area_name": "OS OOSTERBEEK 10-1i",
+      "operator": "Liander",
+      "municipality": "Renkum",
+      "province": "Gelderland",
+      "lat": 51.99309,
+      "lon": 5.83892,
+      "supply_area_id": "OS OOSTERBEEK 10-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 6.3012,
+        "queue_requests": 13,
+        "relief_year": null,
+        "capacity_mw": 34
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 2.943,
+        "queue_requests": 12,
+        "relief_year": null,
+        "capacity_mw": 55
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:7142:Liander",
+      "slug": "pc4-7142-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7142-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A7142%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "7142",
+      "area_name": "OS BORCULO 20-3i",
+      "operator": "Liander",
+      "municipality": "Oost Gelre",
+      "province": "Gelderland",
+      "lat": 52.03273,
+      "lon": 6.65328,
+      "supply_area_id": "OS BORCULO 20-3i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 54.77002,
+        "queue_requests": 34,
+        "relief_year": null,
+        "capacity_mw": 85
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 43.834,
+        "queue_requests": 22,
+        "relief_year": 2036,
+        "capacity_mw": 171
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:7467:Enexis",
+      "slug": "pc4-7467-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7467-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A7467%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "7467",
+      "area_name": "RS Rijssen",
+      "operator": "Enexis",
+      "municipality": "Wierden",
+      "province": "Overijssel",
+      "lat": 52.33952,
+      "lon": 6.52031,
+      "supply_area_id": "RS",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 19.056,
+        "queue_requests": 74,
+        "relief_year": 2028,
+        "capacity_mw": 43.57
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 16.134,
+        "queue_requests": 60,
+        "relief_year": 2028,
+        "capacity_mw": 43.57
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:7702:Enexis",
+      "slug": "pc4-7702-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7702-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A7702%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "7702",
+      "area_name": "DDV Dedemsvaart",
+      "operator": "Enexis",
+      "municipality": "Hardenberg",
+      "province": "Overijssel",
+      "lat": 52.5892,
+      "lon": 6.45176,
+      "supply_area_id": "DDV",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 12.808,
+        "queue_requests": 30,
+        "relief_year": 2026,
+        "capacity_mw": 43.19
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 5.419,
+        "queue_requests": 14,
+        "relief_year": null,
+        "capacity_mw": 43.19
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:7924:Enexis",
+      "slug": "pc4-7924-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-7924-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A7924%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "7924",
+      "area_name": "MP Meppel",
+      "operator": "Enexis",
+      "municipality": "De Wolden",
+      "province": "Drenthe",
+      "lat": 52.66641,
+      "lon": 6.37229,
+      "supply_area_id": "MP",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 26.381,
+        "queue_requests": 85,
+        "relief_year": null,
+        "capacity_mw": 81.99
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 42.208,
+        "queue_requests": 65,
+        "relief_year": null,
+        "capacity_mw": 76.57
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:8211:Liander",
+      "slug": "pc4-8211-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8211-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A8211%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "8211",
+      "area_name": "OS LELYSTAD 10-1i",
+      "operator": "Liander",
+      "municipality": "Lelystad",
+      "province": "Flevoland",
+      "lat": 52.53856,
+      "lon": 5.51113,
+      "supply_area_id": "OS LELYSTAD 10-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 11.30318,
+        "queue_requests": 34,
+        "relief_year": null,
+        "capacity_mw": 38
+      },
+      "feed_in": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": 14.481,
+        "queue_requests": 19,
+        "relief_year": null,
+        "capacity_mw": 66
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:8412:Liander",
+      "slug": "pc4-8412-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8412-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A8412%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "8412",
+      "area_name": "OS GORREDIJK 20-2i",
+      "operator": "Liander",
+      "municipality": "Heerenveen",
+      "province": "Friesland",
+      "lat": 53.00241,
+      "lon": 6.17233,
+      "supply_area_id": "OS GORREDIJK 20-2i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 4.14122,
+        "queue_requests": 7,
+        "relief_year": 2027,
+        "capacity_mw": 91
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 2.129,
+        "queue_requests": 7,
+        "relief_year": 2027,
+        "capacity_mw": 182
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:8584:Liander",
+      "slug": "pc4-8584-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8584-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A8584%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "8584",
+      "area_name": "Lemmer 10kV",
+      "operator": "Liander",
+      "municipality": "Súdwest-Fryslân",
+      "province": "Friesland",
+      "lat": 52.88299,
+      "lon": 5.45939,
+      "supply_area_id": "Lemmer 10kV",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 8.86402,
+        "queue_requests": 23,
+        "relief_year": 2033,
+        "capacity_mw": 36
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 9.381,
+        "queue_requests": 25,
+        "relief_year": 2033,
+        "capacity_mw": 36
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:8881:Liander",
+      "slug": "pc4-8881-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-8881-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A8881%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "8881",
+      "area_name": "OS HERBAYUM 20KV 20-1i",
+      "operator": "Liander",
+      "municipality": "Terschelling",
+      "province": "Friesland",
+      "lat": 53.37584,
+      "lon": 5.21004,
+      "supply_area_id": "OS HERBAYUM 20KV 20-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 5.57748,
+        "queue_requests": 12,
+        "relief_year": null,
+        "capacity_mw": 65
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 23.875,
+        "queue_requests": 10,
+        "relief_year": 2029,
+        "capacity_mw": 65
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:9132:Liander",
+      "slug": "pc4-9132-liander",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9132-liander.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A9132%3ALiander",
+      "area_type": "postcode4",
+      "area_id": "9132",
+      "area_name": "OS DOKKUM 10-1i",
+      "operator": "Liander",
+      "municipality": "Noardeast-Fryslân",
+      "province": "Friesland",
+      "lat": 53.32666,
+      "lon": 6.148,
+      "supply_area_id": "OS DOKKUM 10-1i",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 3.06548,
+        "queue_requests": 5,
+        "relief_year": 2031,
+        "capacity_mw": 22
+      },
+      "feed_in": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": 2031,
+        "capacity_mw": 22
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:9362:Enexis",
+      "slug": "pc4-9362-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9362-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A9362%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "9362",
+      "area_name": "VVL20 Vierverlaten 20 kV",
+      "operator": "Enexis",
+      "municipality": "Westerkwartier",
+      "province": "Groningen",
+      "lat": 53.18409,
+      "lon": 6.31683,
+      "supply_area_id": "VVL20",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": 86.39
+      },
+      "feed_in": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": null,
+        "queue_requests": null,
+        "relief_year": null,
+        "capacity_mw": 86.39
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:9602:Enexis",
+      "slug": "pc4-9602-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9602-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A9602%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "9602",
+      "area_name": "KWD Kropswolde",
+      "operator": "Enexis",
+      "municipality": "Midden-Groningen",
+      "province": "Groningen",
+      "lat": 53.15228,
+      "lon": 6.74263,
+      "supply_area_id": "KWD",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "red",
+        "status_code": 3,
+        "status_label_nl": "Rood",
+        "queue_mw": 34.849,
+        "queue_requests": 53,
+        "relief_year": 2029,
+        "capacity_mw": 123.48
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 23.687,
+        "queue_requests": 48,
+        "relief_year": 2029,
+        "capacity_mw": 123.48
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:9797:Enexis",
+      "slug": "pc4-9797-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9797-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A9797%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "9797",
+      "area_name": "GNHU Groningen Hunze",
+      "operator": "Enexis",
+      "municipality": "Groningen",
+      "province": "Groningen",
+      "lat": 53.27405,
+      "lon": 6.65293,
+      "supply_area_id": "GNHU",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "orange",
+        "status_code": 2,
+        "status_label_nl": "Oranje",
+        "queue_mw": 3.898,
+        "queue_requests": 6,
+        "relief_year": 2026,
+        "capacity_mw": 86.4
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 2.692,
+        "queue_requests": 14,
+        "relief_year": 2026,
+        "capacity_mw": 86.4
+      },
+      "history": [],
+      "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",
+      "license_url": "https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
+      "attribution": "gezamenlijke netbeheerders 2026. De gezamenlijke regionale netbeheerders behouden hun intellectuele eigendomsrechten (zoals het databankenrecht).",
+      "source_url": "https://data.partnersinenergie.nl/api/download/congestie_pc6.csv"
+    },
+    {
+      "api_version": "1.0.0",
+      "id": "pc4:9997:Enexis",
+      "slug": "pc4-9997-enexis",
+      "url": "https://zkalinin41-png.github.io/netcongestie-nl/api/v1/areas/pc4-9997-enexis.json",
+      "map_url": "https://zkalinin41-png.github.io/netcongestie-nl/#area=pc4%3A9997%3AEnexis",
+      "area_type": "postcode4",
+      "area_id": "9997",
+      "area_name": "EHAVM Eemshaven Midden",
+      "operator": "Enexis",
+      "municipality": "Het Hogeland",
+      "province": "Groningen",
+      "lat": 53.3862,
+      "lon": 6.67606,
+      "supply_area_id": "EHAVM",
+      "year": null,
+      "retrieved_at": "2026-12-04T15:48:25Z",
+      "offtake": {
+        "status": "yellow",
+        "status_code": 1,
+        "status_label_nl": "Geel",
+        "queue_mw": 11.445,
+        "queue_requests": 8,
+        "relief_year": 2026,
+        "capacity_mw": 350.09
+      },
+      "feed_in": {
+        "status": "transparent",
+        "status_code": 0,
+        "status_label_nl": "Transparant",
+        "queue_mw": 6.215,
+        "queue_requests": 4,
+        "relief_year": 2026,
+        "capacity_mw": 345.54
       },
       "history": [],
       "license": "Energie Dataportaal open-omgeving gebruiksvoorwaarden (2025-04-17)",

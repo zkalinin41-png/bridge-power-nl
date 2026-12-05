@@ -190,6 +190,48 @@ def size_options(
     return [grid, battery, wkk, *contracts]
 
 
+_STATUS_EN = {
+    "red": "Red",
+    "orange": "Orange",
+    "yellow": "Yellow",
+    "transparent": "Open",
+    "no_information": "Unknown",
+}
+
+
+def recommendation(
+    options: list[SizedOption],
+    *,
+    relief_year: int | None,
+    status: str | None,
+) -> str:
+    """One sentence. Finite lead times rank ahead of open-ended minimums."""
+
+    names = {
+        "bess_genset": "A battery and genset",
+        "wkk_hybrid": "A WKK hybrid",
+        "grid_wait": "Waiting for the grid",
+    }
+    colour = _STATUS_EN.get(status or "", "Unknown")
+    bridges = [option for option in options if option.id in names and option.id != "grid_wait"]
+    bridges.sort(key=lambda option: (option.lead_open_ended, option.lead_months is None, option.lead_months or 0))
+    grid = next(option for option in options if option.id == "grid_wait")
+    if relief_year is not None and grid.lead_months is not None:
+        grid_bit = f"Grid relief is {relief_year}, about {grid.lead_months:g} months."
+    else:
+        grid_bit = "No relief year is published for this area."
+    if not bridges or bridges[0].lead_months is None:
+        return f"The area is {colour}. {grid_bit}"
+    first = bridges[0]
+    lead = (
+        f"more than {first.lead_months:g} months"
+        if first.lead_open_ended
+        else f"{first.lead_months:g} months"
+    )
+    kind = "a cited minimum" if first.lead_basis == "cited_minimum" else "a project assumption"
+    return f"The area is {colour}. {names[first.id]} is the shortest bridge shown, at {lead} ({kind}). {grid_bit}"
+
+
 def timeline(options: list[SizedOption]) -> list[TimelineRow]:
     return [
         TimelineRow(

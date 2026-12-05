@@ -69,6 +69,11 @@ class Catalog:
             data_mode=self.mode,
         )
 
+    def known(self) -> list[AreaRecord]:
+        rows = [area for areas in self.by_pc4.values() for area in areas]
+        rows.sort(key=lambda area: (area.pc4, area.operator))
+        return rows
+
     def search(self, text: str, *, limit: int, offset: int) -> tuple[int, list[AreaRecord]]:
         needle = text.casefold().strip()
         if self.mode == "live" and needle.isdigit() and len(needle) == 4:

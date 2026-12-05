@@ -29,7 +29,7 @@ from bridge_power.models import (
     SizedOption,
     TraceStep,
 )
-from bridge_power.sizing import size_options, timeline
+from bridge_power.sizing import recommendation, size_options, timeline
 from bridge_power.sources import ATTRIBUTION_GRID, Citation, citation
 from bridge_power.specsheet import explanation, to_markdown
 
@@ -94,19 +94,34 @@ class Ctx:
     done: set[str] = field(default_factory=lambda: set())
 
 
+class _Steps(list[TraceStep]):
+    def __init__(self, hook: object = None) -> None:
+        super().__init__()
+        self.hook = hook
+
+    def append(self, step: TraceStep) -> None:
+        super().append(step)
+        hook = self.hook
+        if callable(hook):
+            hook(step)
+
+
 def run_configuration(
     request: ConfigureRequest,
     *,
     model: Model,
     catalog: Catalog,
     demo: bool,
+    on_step: object = None,
+    run_id: str | None = None,
 ) -> ConfigureResponse:
     try:
         assumptions, notes = apply_overrides(request.assumptions)
     except ValueError as exc:
         raise RunError(422, str(exc)) from exc
     boundary = boundary_for(request.note, sizing=True)
-    steps: list[TraceStep] = [
+    steps: _Steps = _Steps(on_step)
+    steps.append(
         _step(
             0,
             "guardrail",
@@ -122,7 +137,7 @@ def run_configuration(
             inputs={"note": request.note},
             outputs={"side": boundary.side, "refused": boundary.refused},
         )
-    ]
+    )
     ctx = Ctx(
         request=request,
         demo=demo,
@@ -184,10 +199,7 @@ def run_configuration(
         _step(
             len(steps),
             "draft",
-            summary=(
-                "Rendered the explanation and the spec sheet from the tool outputs. "
-                f"Model note: {status}."
-            ),
+            summary="Drafted the comparison",
             tool=None,
             outputs={"model_note_status": status},
             assumptions=[item.detail for item in assumptions if item.overridden or item.basis == "cited"],
@@ -196,11 +208,15 @@ def run_configuration(
     warnings = list(ctx.load.warnings) + list(ctx.notes)
     if ctx.congestion.mixed_colours:
         warnings.append(
-            "This postcode mixes PC6 colours. The stored colour is the highest code, "
-            "which is a rollup choice of netcongestie-nl, not a new measurement."
+            "This postcode mixes published colours. The colour shown is the strongest one."
         )
     result = ConfigureResponse(
-        run_id=uuid.uuid4().hex[:12],
+        run_id=run_id or uuid.uuid4().hex[:12],
+        headline=recommendation(
+            ctx.options,
+            relief_year=ctx.congestion.primary.relief_year,
+            status=ctx.congestion.primary.status,
+        ),
         demo=demo,
         model=model.name,
         boundary=boundary,
@@ -259,7 +275,10 @@ def _resolve(ctx: Ctx, steps: list[TraceStep]) -> None:
         _step(
             len(steps),
             "tool",
-            summary=f"Resolved {location.label} to postcode {location.pc4} via {location.resolver}.",
+            summary=(
+                f"Resolved postcode {location.pc4}"
+                + (f" · {location.municipality}" if location.municipality else "")
+            ),
             tool="resolve_location",
             inputs={"query": ctx.request.query},
             outputs=location.model_dump(mode="json"),
@@ -280,9 +299,7 @@ def _lookup(ctx: Ctx, steps: list[TraceStep]) -> None:
         _step(
             len(steps),
             "tool",
-            summary=(
-                f"Offtake {area.status} for {area.pc4}, {area.operator}. {view.relief_note} {view.queue_note}"
-            ),
+            summary=f"Read {area.operator} area record",
             tool="lookup_congestion",
             inputs={"pc4": ctx.location.pc4, "operator": ctx.request.operator},
             outputs=view.model_dump(mode="json"),
@@ -307,9 +324,7 @@ def _load(ctx: Ctx, steps: list[TraceStep]) -> None:
         _step(
             len(steps),
             "tool",
-            summary=(
-                f"Load peak {profile.peak_kw:g} kW from {profile.source}."
-            ),
+            summary=f"Read load · {profile.peak_kw:g} kW peak",
             tool="normalize_load",
             inputs={
                 "peak_kw": ctx.request.peak_kw,
@@ -348,10 +363,7 @@ def _size(ctx: Ctx, steps: list[TraceStep]) -> None:
         _step(
             len(steps),
             "tool",
-            summary=(
-                "Sized five options in code. Model arguments were not used. "
-                f"Unserved fraction {fraction:g} for colour {area.status or 'missing'}."
-            ),
+            summary="Sized battery and genset, WKK, and contracts",
             tool="size_options",
             inputs={
                 "peak_kw": ctx.load.peak_kw,
