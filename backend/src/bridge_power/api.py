@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse, PlainTextResponse, Response
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -162,12 +162,12 @@ def create_app(*, demo: bool | None = None, trace_path: Path | None = None) -> F
         if assets.is_dir():
             app.mount("/assets", StaticFiles(directory=assets), name="assets")
 
-        @app.get("/")
+        @app.get("/", response_model=None)
         def index() -> FileResponse:
             return FileResponse(dist / "index.html")
 
-        @app.get("/{full_path:path}")
-        def spa(full_path: str) -> FileResponse | PlainTextResponse:
+        @app.get("/{full_path:path}", response_model=None)
+        def spa(full_path: str) -> FileResponse:
             if full_path.startswith("api/"):
                 raise HTTPException(status_code=404, detail="Not found.")
             candidate = dist / full_path
