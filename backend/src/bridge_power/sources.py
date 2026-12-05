@@ -66,7 +66,7 @@ CITATIONS: dict[str, Citation] = {
         ),
         licence_url="https://data.partnersinenergie.nl/support/juridisch/algemene-gebruiksvoorwaarden/",
         note=(
-            "Offtake colours, and supply-area queue and expected_year_resolved, "
+            "Offtake colours, and queue, capacity, and relief_year on the v1 area record, "
             "from the published JSON. "
             + ATTRIBUTION_GRID
             + " Figures are indicative and are not a transport-capacity confirmation."

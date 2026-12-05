@@ -1,8 +1,8 @@
-"""Typed client for the netcongestie-nl v1 JSON API.
+"""Client for netcongestie-nl API v1.0.0.
 
-The client does not import that project. It validates the record shape
-documented with the 2026-12-04 snapshot. v1 was not published on 2026-12-05
-(docs/api.md missing, /api/v1/ 404), so demo mode reads the fixture only.
+Pinned to git tag v1.0.0 and https://zkalinin41-png.github.io/netcongestie-nl/api/v1/schema.json.
+This module does not import that project. Demo and tests read the fixture.
+Normal mode fetches the live files and does not fall back to the fixture.
 """
 
 from __future__ import annotations
@@ -14,106 +14,157 @@ from typing import Literal
 import httpx
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-API_VERSION = "v1"
+API_VERSION = "1.0.0"
 API_BASE = "https://zkalinin41-png.github.io/netcongestie-nl/api/v1"
-MAP_SITE = "https://zkalinin41-png.github.io/netcongestie-nl/"
-CHECKED_ON = "2026-12-05"
+SCHEMA_URL = f"{API_BASE}/schema.json"
+DOCS_URL = "https://github.com/zkalinin41-png/netcongestie-nl/blob/v1.0.0/docs/api.md"
 FIXTURE = Path(__file__).resolve().parent / "data" / "fixtures" / "netcongestie_v1.json"
 
-DataMode = Literal["fixture", "live"]
+JsonScalar = str | int | float | bool | None
 
 
 class SchemaError(ValueError):
-    """The payload is not the pinned v1 record schema."""
+    """The payload is not API v1.0.0."""
 
 
 class ApiSource(BaseModel):
     model_config = ConfigDict(extra="ignore")
 
-    id: str
-    title: str
-    source_url: str
+    id: str | None = None
+    title: str | None = None
+    source_url: str | None = None
     license: str
-    license_url: str
+    license_url: str | None = None
     attribution: str
-    retrieved_at: str
-    description: str = ""
+
+
+class ApiIndex(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    api_version: Literal["1.0.0"]
+    title: str | None = None
+    snapshot_date: str | None
+    retrieved_at: str | None
+    base_url: str
+    area_count: int
+    deep_link: str
+    endpoints: dict[str, str]
 
 
 class ApiMeta(BaseModel):
-    model_config = ConfigDict(extra="ignore")
+    model_config = ConfigDict(extra="forbid")
 
-    schema_version: int
-    dataset: str
-    retrieved_at: str
-    content_hash: str
-    indicative: bool
-    attribution: str
+    api_version: Literal["1.0.0"]
+    snapshot_date: str | None
+    retrieved_at: str | None
+    content_hash: str | None = None
+    demo: bool = False
+    operators: list[str]
+    attribution: str | None
     sources: list[ApiSource]
 
 
-class ApiRecord(BaseModel):
-    """One area row as documented by netcongestie-nl."""
+class Direction(BaseModel):
+    model_config = ConfigDict(extra="forbid")
 
-    model_config = ConfigDict(extra="ignore")
+    status: str | None
+    status_code: int | None
+    status_label_nl: str | None = None
+    queue_mw: float | None
+    queue_requests: float | None
+    relief_year: int | None
+    capacity_mw: float | None
 
+
+class HistoryItem(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    retrieved_at: str | None
+    direction: str | None
+    before_status: JsonScalar = None
+    after_status: JsonScalar = None
+    before_code: JsonScalar = None
+    after_code: JsonScalar = None
+
+
+class ApiArea(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    api_version: Literal["1.0.0"]
     id: str
+    slug: str
+    url: str
+    map_url: str
     area_type: Literal["postcode4", "supply_area"]
     area_id: str
-    operator: str
-    direction: Literal["offtake", "feed_in"]
-    direction_nl: str
-    source: str
-    retrieved_at: str
-    source_url: str
-    license: str
-    license_url: str
     area_name: str | None = None
-    status_code: int | None = None
-    status: str | None = None
-    status_label_nl: str | None = None
-    pc6_count: int | None = None
-    status_counts: dict[str, int] | None = None
+    operator: str
     municipality: str | None = None
     province: str | None = None
     lat: float | None = None
     lon: float | None = None
-    queue_mw: float | None = None
-    queue_requests: float | None = None
-    capacity_mw: float | None = None
-    required_mw: float | None = None
-    expected_year_resolved: int | None = None
-    detail_url: str | None = None
-    geometry_license: str | None = None
+    supply_area_id: str | None = None
+    year: int | None = None
+    retrieved_at: str | None
+    offtake: Direction | None
+    feed_in: Direction | None
+    history: list[HistoryItem]
+    license: str | None
+    license_url: str | None = None
+    attribution: str | None
+    source_url: str | None
 
 
-class ApiHistory(BaseModel):
+class PostcodeRef(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    id: str
+    slug: str
+    operator: str
+    url: str
+
+
+class ApiPostcodes(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    api_version: Literal["1.0.0"]
+    postcodes: dict[str, list[PostcodeRef]]
+
+
+class ApiChange(BaseModel):
     model_config = ConfigDict(extra="ignore")
 
-    since: str
-    month: str
-    month_changes: list[dict[str, object]] = Field(default_factory=list)
+    id: str
+    direction: Literal["offtake", "feed_in"]
+    map_url: str
+    before_status: JsonScalar = None
+    after_status: JsonScalar = None
+    url: str | None = None
+    slug: str | None = None
+
+
+class ApiChanges(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    api_version: Literal["1.0.0"]
+    since: str | None = None
+    month: str | None = None
     note: str | None = None
-
-
-class ApiAlerts(BaseModel):
-    model_config = ConfigDict(extra="ignore")
-
-    version: str
-    title: str
-    items: list[dict[str, object]] = Field(default_factory=list)
+    truncated: bool
+    changes: list[ApiChange]
 
 
 class ApiBundle(BaseModel):
-    api_version: Literal["v1"]
-    base_url: str
+    """Demo fixture: index files plus the area records those tests need."""
+
+    api_version: Literal["1.0.0"]
     live: bool
-    checked_on: str
     note: str
+    index: ApiIndex
     meta: ApiMeta
-    history: ApiHistory
-    alerts: ApiAlerts
-    records: list[ApiRecord]
+    postcodes: ApiPostcodes
+    changes: ApiChanges
+    areas: list[ApiArea] = Field(default_factory=list)
 
 
 def parse_bundle(payload: object) -> ApiBundle:
@@ -121,75 +172,72 @@ def parse_bundle(payload: object) -> ApiBundle:
         bundle = ApiBundle.model_validate(payload)
     except ValidationError as exc:
         raise SchemaError(str(exc)) from exc
-    if bundle.meta.schema_version != 1:
-        raise SchemaError(f"Unsupported schema_version {bundle.meta.schema_version}")
     return bundle
 
 
-def parse_record(payload: object) -> ApiRecord:
+def parse_area(payload: object) -> ApiArea:
     try:
-        return ApiRecord.model_validate(payload)
+        return ApiArea.model_validate(payload)
     except ValidationError as exc:
         raise SchemaError(str(exc)) from exc
-
-
-def record_url(record_id: str, base: str = API_BASE) -> str:
-    return f"{base}/records/{record_id}.json"
-
-
-def map_url(pc4: str) -> str:
-    return f"{MAP_SITE}?q={pc4}"
 
 
 class NetcongestieClient:
     def __init__(self, *, demo: bool, base_url: str = API_BASE) -> None:
         self.demo = demo
         self.base_url = base_url.rstrip("/")
+        self._areas: dict[str, ApiArea] = {}
 
     def load(self) -> ApiBundle:
         if self.demo:
-            return self._fixture()
-        try:
-            return self._live()
-        except (httpx.HTTPError, SchemaError, OSError):
-            bundle = self._fixture()
-            return bundle.model_copy(
-                update={
-                    "live": False,
-                    "note": (
-                        "v1 did not return a valid bundle. Using the offline fixture. "
-                        + bundle.note
-                    ),
-                }
-            )
-
-    def _fixture(self) -> ApiBundle:
-        payload = json.loads(FIXTURE.read_text(encoding="utf-8"))
-        return parse_bundle(payload)
-
-    def _live(self) -> ApiBundle:
-        meta = self._get("meta.json")
-        history = self._get("history.json")
-        alerts = self._get("alerts.json")
-        records = self._get("records.json")
-        return parse_bundle(
-            {
-                "api_version": API_VERSION,
-                "base_url": self.base_url,
-                "live": True,
-                "checked_on": CHECKED_ON,
-                "note": "Loaded from the pinned v1 API.",
-                "meta": meta,
-                "history": history,
-                "alerts": alerts,
-                "records": records["records"] if isinstance(records, dict) else records,
-            }
+            bundle = self._read_fixture()
+            for area in bundle.areas:
+                self._areas[area.url] = area
+            return bundle
+        index = self._model(ApiIndex, self._get("index.json"))
+        meta = self._model(ApiMeta, self._get("meta.json"))
+        postcodes = self._model(ApiPostcodes, self._get("postcodes.json"))
+        changes = self._model(ApiChanges, self._get("changes.json"))
+        return ApiBundle(
+            api_version=API_VERSION,
+            live=True,
+            note="Loaded from netcongestie-nl API v1.0.0.",
+            index=index,
+            meta=meta,
+            postcodes=postcodes,
+            changes=changes,
+            areas=[],
         )
 
+    def area(self, url: str) -> ApiArea:
+        cached = self._areas.get(url)
+        if cached is not None:
+            return cached
+        if self.demo:
+            raise SchemaError(f"Fixture has no area {url}")
+        loaded = parse_area(self._get_url(url))
+        self._areas[url] = loaded
+        return loaded
+
+    def _read_fixture(self) -> ApiBundle:
+        return parse_bundle(json.loads(FIXTURE.read_text(encoding="utf-8")))
+
     def _get(self, name: str) -> object:
-        response = httpx.get(f"{self.base_url}/{name}", timeout=20)
-        response.raise_for_status()
+        return self._get_url(f"{self.base_url}/{name}")
+
+    def _get_url(self, url: str) -> object:
+        try:
+            response = httpx.get(url, timeout=30)
+            response.raise_for_status()
+        except httpx.HTTPError as exc:
+            raise SchemaError(f"GET {url} failed: {exc}") from exc
         body = response.json()
-        if not isinstance(body, (dict, list)):
-            raise SchemaError(f"{name} is not a JSON object or list")
+        if not isinstance(body, dict):
+            raise SchemaError(f"{url} is not a JSON object")
         return body
+
+    def _model[T: BaseModel](self, kind: type[T], payload: object) -> T:
+        try:
+            return kind.model_validate(payload)
+        except ValidationError as exc:
+            raise SchemaError(str(exc)) from exc

@@ -1,53 +1,36 @@
-"""Schema validation and provenance for the pinned v1 client."""
-
-from pydantic import ValidationError
+"""Schema validation for the pinned v1.0.0 client."""
 
 from bridge_power.congestion import open_catalog
-from bridge_power.netcongestie import SchemaError, parse_bundle, parse_record
+from bridge_power.netcongestie import SchemaError, parse_area, parse_bundle
 
 
-def test_fixture_bundle_validates() -> None:
+def test_fixture_matches_v1() -> None:
     catalog = open_catalog(demo=True)
-    assert catalog.bundle.api_version == "v1"
-    assert catalog.bundle.live is False
-    assert catalog.bundle.meta.schema_version == 1
-    assert catalog.bundle.meta.dataset == "netcongestie-nl"
+    bundle = catalog.bundle
+    assert bundle.api_version == "1.0.0"
+    assert bundle.live is False
+    assert bundle.index.api_version == "1.0.0"
+    assert bundle.meta.api_version == "1.0.0"
+    assert bundle.meta.snapshot_date == "2026-12-04"
+    assert bundle.areas
+    assert bundle.areas[0].api_version == "1.0.0"
 
 
-def test_record_schema_rejects_missing_operator() -> None:
+def test_bundle_rejects_other_versions() -> None:
+    payload = open_catalog(demo=True).bundle.model_dump(mode="json")
+    payload["index"]["api_version"] = "0.9.0"
     try:
-        parse_record({"id": "x", "area_type": "postcode4", "area_id": "1015"})
+        parse_bundle(payload)
+    except SchemaError as exc:
+        assert "api_version" in str(exc)
+    else:
+        raise AssertionError("expected SchemaError")
+
+
+def test_area_requires_operator_and_directions() -> None:
+    try:
+        parse_area({"api_version": "1.0.0", "id": "pc4:1015:Liander"})
     except SchemaError as exc:
         assert "operator" in str(exc)
     else:
         raise AssertionError("expected SchemaError")
-
-
-def test_bundle_schema_rejects_unknown_version() -> None:
-    catalog = open_catalog(demo=True)
-    payload = catalog.bundle.model_dump(mode="json")
-    payload["meta"]["schema_version"] = 9
-    try:
-        parse_bundle(payload)
-    except SchemaError as exc:
-        assert "schema_version" in str(exc)
-    else:
-        raise AssertionError("expected SchemaError")
-
-
-def test_validation_error_is_wrapped() -> None:
-    try:
-        parse_record({"id": 1})
-    except SchemaError:
-        return
-    raise AssertionError("expected SchemaError")
-
-
-def test_direct_model_still_rejects() -> None:
-    from bridge_power.netcongestie import ApiRecord
-
-    try:
-        ApiRecord.model_validate({"id": "only"})
-    except ValidationError:
-        return
-    raise AssertionError("expected ValidationError")

@@ -42,7 +42,7 @@ def list_red(catalog: Catalog, text: str, *, limit: int, offset: int) -> RadarPa
                 province=area.province,
                 status=area.status,
                 area_name=area.area_name,
-                expected_year_resolved=area.expected_year_resolved,
+                relief_year=area.relief_year,
                 queue_mw=area.queue_mw,
             )
             for area in rows

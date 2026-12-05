@@ -228,7 +228,7 @@ def _grid_option(
             lead_open_ended=False,
             lead_basis="not_published",
             lead_note=(
-                f"No expected_year_resolved is published for {where} in the snapshot."
+                f"No relief_year is published for {where}."
                 + signal
             ),
             source_ids=["netcongestie", "enexis_wachtlijst"] if enexis else ["netcongestie"],
@@ -247,7 +247,7 @@ def _grid_option(
         lead_open_ended=False,
         lead_basis="published_year",
         lead_note=(
-            f"expected_year_resolved is {relief_year}. The file does not publish a month, "
+            f"relief_year is {relief_year}. The file does not publish a month, "
             f"so the bar counts whole months from the snapshot month to January of that year. "
             f"From {snapshot.isoformat()} that is {months} months."
             + signal

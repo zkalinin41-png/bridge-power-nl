@@ -89,7 +89,7 @@ class AreaRecord(BaseModel):
     queue_requests: float | None = None
     capacity_mw: float | None = None
     required_mw: float | None = None
-    expected_year_resolved: int | None = None
+    relief_year: int | None = None
     supply_detail_url: str | None = None
     record_id: str | None = None
     record_url: str | None = None
@@ -246,7 +246,7 @@ class AreaHit(BaseModel):
     province: str | None
     status: str | None
     area_name: str | None
-    expected_year_resolved: int | None
+    relief_year: int | None
     queue_mw: float | None
 
 

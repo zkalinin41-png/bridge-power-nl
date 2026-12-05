@@ -47,6 +47,7 @@ class Model(Protocol):
 
     def complete(self, messages: list[dict[str, object]], tools: list[dict[str, object]]) -> Turn:
         """Return the next tool call or a final note."""
+        ...
 
 
 class ScriptedModel:
