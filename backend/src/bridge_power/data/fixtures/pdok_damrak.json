@@ -1,0 +1,12 @@
+{
+  "query": "Damrak 1, Amsterdam",
+  "weergavenaam": "Damrak 1, 1012LG Amsterdam",
+  "postcode": "1012LG",
+  "pc4": "1012",
+  "municipality": "Amsterdam",
+  "province": "Noord-Holland",
+  "lat": 52.37714446,
+  "lon": 4.89803846,
+  "recorded_from": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?fq=type:adres&q=Damrak%201%20Amsterdam&rows=1",
+  "recorded_on": "2026-12-05"
+}
