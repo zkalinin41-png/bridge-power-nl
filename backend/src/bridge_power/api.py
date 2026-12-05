@@ -2,11 +2,16 @@
 
 from __future__ import annotations
 
+import json
 import os
+import queue
+import threading
+import time
+import uuid
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query
-from fastapi.responses import FileResponse, Response
+from fastapi.responses import FileResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -16,6 +21,7 @@ from bridge_power.congestion import open_catalog
 from bridge_power.guardrails import boundary_for
 from bridge_power.llm import select_model
 from bridge_power.models import (
+    AreaRecord,
     AskRequest,
     AskResponse,
     ConfigureRequest,
@@ -25,6 +31,7 @@ from bridge_power.models import (
     Dossier,
     GridIndex,
     RadarPage,
+    TraceStep,
 )
 from bridge_power.radar import RadarError, dossier, list_red
 from bridge_power.sources import ATTRIBUTION_GRID, CAN, CANNOT, CITATIONS
@@ -51,6 +58,7 @@ def create_app(*, demo: bool | None = None, trace_path: Path | None = None) -> F
     app.state.model = model
     app.state.model_warning = model_warning
     app.state.runs = {}
+    app.state.cancels = {}
     app.state.traces = TraceLog(path)
     app.state.catalog = open_catalog(demo=demo_flag)
 
@@ -96,6 +104,87 @@ def create_app(*, demo: bool | None = None, trace_path: Path | None = None) -> F
         app.state.runs[result.run_id] = result
         app.state.traces.write(result.run_id, result.trace)
         return result
+
+    @app.post("/api/runs/stream")
+    def stream_run(body: ConfigureRequest) -> StreamingResponse:
+        run_id = uuid.uuid4().hex[:12]
+        cancel = threading.Event()
+        app.state.cancels[run_id] = cancel
+        incoming: queue.Queue[tuple[str, object] | None] = queue.Queue()
+
+        def on_step(step: TraceStep) -> None:
+            if cancel.is_set():
+                raise RunError(499, "Cancelled")
+            if app.state.demo:
+                for _ in range(4):
+                    if cancel.is_set():
+                        raise RunError(499, "Cancelled")
+                    time.sleep(0.08)
+            incoming.put(("step", step.model_dump(mode="json")))
+
+        def worker() -> None:
+            try:
+                result = run_configuration(
+                    body,
+                    model=app.state.model,
+                    catalog=app.state.catalog,
+                    demo=app.state.demo,
+                    on_step=on_step,
+                    run_id=run_id,
+                )
+                if cancel.is_set():
+                    incoming.put(("cancelled", {"run_id": run_id}))
+                    return
+                if app.state.model_warning:
+                    result.warnings.append(app.state.model_warning)
+                app.state.runs[result.run_id] = result
+                app.state.traces.write(result.run_id, result.trace)
+                incoming.put(("result", result.model_dump(mode="json")))
+            except RunError as exc:
+                kind = "cancelled" if exc.status_code == 499 else "error"
+                incoming.put((kind, {"status": exc.status_code, "message": exc.message, "run_id": run_id}))
+            finally:
+                incoming.put(None)
+
+        def generate():
+            yield _sse("start", {"run_id": run_id})
+            threading.Thread(target=worker, daemon=True).start()
+            while True:
+                item = incoming.get()
+                if item is None:
+                    break
+                kind, payload = item
+                yield _sse(kind, payload)
+
+        return StreamingResponse(generate(), media_type="text/event-stream")
+
+    @app.post("/api/runs/{run_id}/cancel")
+    def cancel_run(run_id: str) -> dict[str, str]:
+        cancel = app.state.cancels.get(run_id)
+        if cancel is None:
+            raise HTTPException(status_code=404, detail="Unknown run.")
+        cancel.set()
+        return {"status": "cancelled"}
+
+    @app.get("/api/areas", response_model=list[AreaRecord])
+    def areas(q: str = "") -> list[AreaRecord]:
+        needle = q.strip()
+        if len(needle) == 4 and needle.isdigit():
+            try:
+                app.state.catalog.view(needle)
+            except KeyError:
+                pass
+        rows = app.state.catalog.known()
+        if needle and not (len(needle) == 4 and needle.isdigit()):
+            folded = needle.casefold()
+            rows = [
+                row
+                for row in rows
+                if folded in row.pc4.casefold()
+                or folded in row.operator.casefold()
+                or folded in (row.municipality or "").casefold()
+            ]
+        return rows
 
     @app.get("/api/runs/{run_id}", response_model=ConfigureResponse)
     def get_run(run_id: str) -> ConfigureResponse:
@@ -176,6 +265,10 @@ def create_app(*, demo: bool | None = None, trace_path: Path | None = None) -> F
             return FileResponse(dist / "index.html")
 
     return app
+
+
+def _sse(event: str, payload: object) -> str:
+    return f"event: {event}\ndata: {json.dumps(payload)}\n\n"
 
 
 def _run(app: FastAPI, run_id: str) -> ConfigureResponse:

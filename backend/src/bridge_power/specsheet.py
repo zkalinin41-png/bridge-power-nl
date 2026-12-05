@@ -34,6 +34,7 @@ def explanation(result: ConfigureResponse) -> str:
     area = result.congestion.primary
     counts = ", ".join(f"{key}: {count}" for key, count in sorted(area.status_counts.items()))
     lines = [
+        result.headline or "Indicative comparison.",
         "Indicative only. This is not engineering advice and not a grid-capacity confirmation.",
         (
             f"{result.location.label} resolves to postcode {result.location.pc4} "
@@ -47,9 +48,6 @@ def explanation(result: ConfigureResponse) -> str:
         ),
         _load_sentence(result),
     ]
-    for option in result.options:
-        lead = _lead_phrase(option.lead_months, option.lead_open_ended, option.lead_basis)
-        lines.append(f"{option.name}: {option.summary} Lead: {lead}. {option.lead_note}")
     lines.append(
         "Signals that are not this site's grid lead time. "
         f"Enexis waiting-list page: “{ENEXIS_WAIT_SENTENCE}” "
@@ -148,13 +146,6 @@ def _load_sentence(result: ConfigureResponse) -> str:
         f"Load from {load.source}: peak {load.peak_kw:g} kW, energy {annual}, "
         f"equivalent full-load hours {hours}."
     )
-
-
-def _lead_phrase(months: float | None, open_ended: bool, basis: str) -> str:
-    if months is None:
-        return "not published"
-    prefix = "more than " if open_ended else ""
-    return f"{prefix}{months:g} months ({basis.replace('_', ' ')})"
 
 
 def _font(paths: tuple[Path, ...]) -> Path:

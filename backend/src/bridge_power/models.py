@@ -187,6 +187,7 @@ class ConfigureResponse(BaseModel):
     timeline: list[TimelineRow] = Field(default_factory=list)
     assumptions: list[Assumption] = Field(default_factory=list)
     sources: list[Citation] = Field(default_factory=list)
+    headline: str = ""
     explanation: str
     model_note: str | None = None
     model_note_status: Literal["recorded", "accepted", "replaced", "none"]

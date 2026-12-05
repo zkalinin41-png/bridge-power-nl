@@ -1,45 +1,86 @@
-import type { ConfigureResult, Dossier, GridIndex, Meta, RadarHit, SourceStage } from "./types";
+import type { Area, Assumption, ConfigureResult, SourceStage } from "./types";
 
-async function read<T>(path: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(path, init);
-  if (!response.ok) {
-    let detail = response.statusText;
-    try {
-      const body = (await response.json()) as { detail?: string };
-      if (body.detail) detail = body.detail;
-    } catch {
-      /* keep status text */
-    }
-    throw new Error(detail);
-  }
+export type StepEvent = {
+  index: number;
+  kind: string;
+  summary: string;
+  tool: string | null;
+};
+
+async function read<T>(path: string): Promise<T> {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(await detail(response));
   return response.json() as Promise<T>;
 }
 
+async function detail(response: Response) {
+  try {
+    const body = (await response.json()) as { detail?: string };
+    return body.detail || response.statusText;
+  } catch {
+    return response.statusText;
+  }
+}
+
 export function getMeta() {
-  return read<Meta>("/api/meta");
+  return read<{ assumptions: Assumption[]; attribution: string; can: string[]; cannot: string[] }>("/api/meta");
 }
 
-export function configure(body: Record<string, unknown>) {
-  return read<ConfigureResult>("/api/configure", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify(body),
-  });
-}
-
-export function getGrid() {
-  return read<GridIndex>("/api/grid");
+export function getAreas(q = "") {
+  return read<Area[]>(`/api/areas?q=${encodeURIComponent(q)}`);
 }
 
 export function getSources() {
   return read<{ stages: SourceStage[] }>("/api/sources");
 }
 
-export function getRadar(q: string) {
-  return read<{ total: number; hits: RadarHit[] }>(`/api/radar?q=${encodeURIComponent(q)}&limit=40`);
+export async function streamRun(
+  body: Record<string, unknown>,
+  handlers: {
+    onStart: (runId: string) => void;
+    onStep: (step: StepEvent) => void;
+    onResult: (result: ConfigureResult) => void;
+    onCancel: () => void;
+    onError: (message: string) => void;
+  },
+  signal: AbortSignal,
+) {
+  const response = await fetch("/api/runs/stream", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(body),
+    signal,
+  });
+  if (!response.ok || !response.body) {
+    handlers.onError(await detail(response));
+    return;
+  }
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let runId = "";
+  while (true) {
+    const chunk = await reader.read();
+    if (chunk.done) break;
+    buffer += decoder.decode(chunk.value, { stream: true });
+    const blocks = buffer.split("\n\n");
+    buffer = blocks.pop() ?? "";
+    for (const block of blocks) {
+      const event = /event: (.+)/.exec(block)?.[1];
+      const data = /data: (.+)/.exec(block)?.[1];
+      if (!event || !data) continue;
+      const payload = JSON.parse(data) as Record<string, unknown>;
+      if (event === "start") {
+        runId = String(payload.run_id);
+        handlers.onStart(runId);
+      } else if (event === "step") handlers.onStep(payload as unknown as StepEvent);
+      else if (event === "result") handlers.onResult(payload as unknown as ConfigureResult);
+      else if (event === "cancelled") handlers.onCancel();
+      else if (event === "error") handlers.onError(String(payload.message ?? "The run failed."));
+    }
+  }
 }
 
-export function getDossier(pc4: string, operator: string) {
-  const query = new URLSearchParams({ operator });
-  return read<Dossier>(`/api/radar/${pc4}?${query}`);
+export function cancelRun(runId: string) {
+  return fetch(`/api/runs/${runId}/cancel`, { method: "POST" });
 }

@@ -19,6 +19,8 @@ export type Area = {
   area_name: string | null;
   municipality: string | null;
   province: string | null;
+  lat: number | null;
+  lon: number | null;
   status_counts: Record<string, number>;
   queue_mw: number | null;
   queue_requests: number | null;
@@ -77,6 +79,7 @@ export type ConfigureResult = {
   options: Option[];
   timeline: { id: string; label: string; months: number | null; open_ended: boolean; basis: string }[];
   assumptions: Assumption[];
+  headline: string;
   explanation: string;
   spec_markdown: string;
   warnings: string[];
