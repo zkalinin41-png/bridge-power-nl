@@ -5,14 +5,17 @@ Indicative sizing and lead dossiers for Dutch grid congestion: wait for the grid
 [![CI](https://github.com/zkalinin41-png/bridge-power-nl/actions/workflows/ci.yml/badge.svg)](https://github.com/zkalinin41-png/bridge-power-nl/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
+![Configurator for postcode 1015 in demo mode](docs/screenshot.png)
+
 ## Quickstart
 
 ```bash
 uv sync --directory backend --group dev
+npm ci --prefix frontend && npm run build --prefix frontend
 uv run --directory backend bridge-power --demo
 ```
 
-`--demo` uses the recorded fixture and a scripted model. No API key. The HTTP API listens on http://127.0.0.1:8000.
+Open http://127.0.0.1:8000. `--demo` uses the recorded fixture and a scripted model. No API key.
 
 Leave off `--demo` to read the live netcongestie-nl API. That needs the network. It still needs no key.
 
@@ -24,7 +27,7 @@ flowchart LR
   api --> client["Bridge Power client"]
   client --> agent["Agent tools"]
   agent --> math["Sizing code"]
-  math --> sheet["Spec sheet and JSON API"]
+  math --> ui["Configurator, radar, grid"]
 ```
 
 The model may call tools and add a note. Kilowatts, kilowatt-hours, and lead months are computed in Python. The spec sheet is rendered from those results.
